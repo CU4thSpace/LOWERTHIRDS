@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>4th Space — Year Calendar</title>
-<meta name="claude:search" content="A year-at-a-glance event calendar for 4th Space showing twelve month grids with coloured bars for each event by format. Switch between years 2021 to 2026, filter by format, search by name or department, and click a day to see event details and listing links. Similar to a wall planner or annual event calendar.">
+<meta name="claude:search" content="A year-at-a-glance event calendar for 4th Space showing twelve month grids with coloured bars for each event by format. Switch between years 2021 to 2026, filter by format, search by name or department and hover or tap a day to see its events. Similar to a wall planner or annual event calendar.">
 <meta name="color-scheme" content="light">
 <link rel="stylesheet" href="https://cu4thspace.github.io/EVENTS/4SPStylesheet.css">
 <style>
@@ -58,25 +58,12 @@
   .pill.cancel{background:repeating-linear-gradient(45deg,var(--c-cancel) 0 3px,#fff 3px 5px)}
   .more{font-size:9px;color:var(--muted);line-height:1}
 
-  aside{width:380px;flex:none;position:sticky;top:58px;max-height:calc(100vh - 58px);min-height:calc(100vh - 140px);overflow:auto;
-    border-left:1px solid var(--line);padding:18px 18px 40px;background:#fff}
-  aside h3{margin:0 0 4px;font-size:16px;color:var(--blue)}
-  aside .hint{color:var(--muted);font-size:13px;line-height:1.5}
-  .ev{border-left:4px solid var(--c-other);padding:8px 10px;margin:10px 0;background:var(--soft);border-radius:0 4px 4px 0}
-  .ev.cancelled{opacity:.65}
-  .ev.cancelled .t{text-decoration:line-through}
-  .ev .t{font-weight:650;line-height:1.3}
-  .ev .m{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
-  .ev .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;background:#fff;border:1px solid var(--line);margin:4px 4px 0 0}
-  .ev a{color:var(--blue);font-size:12px}
-  .ev ul{margin:5px 0 0 16px;padding:0;font-size:12px;color:#333}
   .tip{position:fixed;z-index:20;pointer-events:none;background:var(--ink);color:#fff;font-size:12px;
     padding:6px 8px;border-radius:4px;max-width:320px;line-height:1.4;display:none}
   .tip b{display:block;margin-bottom:2px}
   .err{padding:40px;color:#b91c1c}
-  @media (max-width:900px){ main{flex-direction:column} aside{width:auto;position:static;max-height:none;border-left:0;border-top:1px solid var(--line)} }
   @media print{
-    header.cal-top{position:static} aside,.search,.bar .chip{display:none}
+    header.cal-top{position:static} .search,.bar .chip{display:none}
     .year{grid-template-columns:repeat(4,1fr);gap:10px} .day{min-height:30px}
   }
 </style>
@@ -85,12 +72,11 @@
 <header class="cal-top">
   <h1>4TH SPACE · EVENTS BY YEAR</h1>
   <div class="years" id="years" role="group" aria-label="Year"></div>
-  <div class="search"><input id="q" type="search" placeholder="Search name, contact, department…" aria-label="Search events"></div>
+  <div class="search"><input id="q" type="search" placeholder="Search events or departments…" aria-label="Search events"></div>
 </header>
 <div class="bar" id="bar"></div>
 <main>
   <section class="year" id="year" aria-live="polite"></section>
-  <aside id="detail"><h3>Select a day</h3><p class="hint">Click any day with events to see the full list here. Hover a day for a quick preview. Use the chips above to filter by format, and the year buttons (or <code>#2025</code> in the URL) to switch years.</p></aside>
 </main>
 <div class="tip" id="tip"></div>
 
@@ -145,7 +131,7 @@
     state.year = y; state.sel = null;
     if (location.hash !== '#'+y) history.replaceState(null, '', '#'+y);
     [...$('years').children].forEach(b => b.setAttribute('aria-pressed', +b.dataset.y === y));
-    renderBar(); renderYear(); resetDetail();
+    renderBar(); renderYear();
   }
 
   const visible = e => {
@@ -163,7 +149,7 @@
     const nA = evs.filter(e => e.kind === 'away' || e.kind === 'internal').length;
     let h = `<span class="stat">${live.length} events in ${state.year}</span>`;
     h += CATS.map(c => count(c.id) ? `<label class="chip ${state.cats.has(c.id)?'':'off'}" data-cat="${c.id}"><input type="checkbox"><span class="sw" style="background:${c.color}"></span>${c.label} <span class="n">${count(c.id)}</span></label>` : '').join('');
-    h += `<span class="sep"></span>`;
+    if (nC || nA) h += `<span class="sep"></span>`;
     if (nC) h += `<label class="chip ${state.showCancelled?'':'off'}" data-t="cancel"><span class="sw" style="background:repeating-linear-gradient(45deg,#b9b9c4 0 3px,#fff 3px 5px)"></span>Cancelled <span class="n">${nC}</span></label>`;
     if (nA) h += `<label class="chip ${state.showAway?'':'off'}" data-t="away"><span class="sw" style="background:var(--c-away)"></span>Staff away / internal <span class="n">${nA}</span></label>`;
     $('bar').innerHTML = h;
@@ -174,7 +160,7 @@
         else state.cats.has(id) ? state.cats.delete(id) : state.cats.add(id); }
       if (c.dataset.t === 'cancel') state.showCancelled = !state.showCancelled;
       if (c.dataset.t === 'away') state.showAway = !state.showAway;
-      renderBar(); renderYear(); if (state.sel) showDay(state.sel);
+      renderBar(); renderYear();
     };
   }
 
@@ -205,48 +191,20 @@
       html += `</div></div>`;
     }
     const yr = $('year'); yr.innerHTML = html;
-    yr.onclick = e => { const c = e.target.closest('.day.has'); if (c) { state.sel = c.dataset.d; yr.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel')); c.classList.add('sel'); showDay(c.dataset.d); } };
     const tip = $('tip');
-    yr.onmousemove = e => {
+    yr.onmousemove = yr.onclick = e => {
       const c = e.target.closest('.day.has'); if (!c) { tip.style.display='none'; return; }
       const list = (byYear[y]||[]).filter(x => x.date === c.dataset.d && visible(x));
-      tip.innerHTML = `<b>${fmtDate(c.dataset.d)}</b>` + list.slice(0,6).map(x => `• ${esc(x.name)}${x.time ? ' <span style="opacity:.7">('+esc(x.time)+')</span>' : ''}`).join('<br>') + (list.length > 6 ? `<br>…and ${list.length-6} more` : '');
+      tip.innerHTML = `<b>${fmtDate(c.dataset.d)}</b>` + list.slice(0,10).map(x => `• ${esc(x.name)}${x.time ? ' <span style="opacity:.7">('+esc(x.time)+')</span>' : ''}`).join('<br>') + (list.length > 10 ? `<br>…and ${list.length-10} more` : '');
       tip.style.display = 'block';
       const tx = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8), ty = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8);
       tip.style.left = tx + 'px'; tip.style.top = ty + 'px';
     };
     yr.onmouseleave = () => tip.style.display = 'none';
-    if (state.q) showSearch();
   }
 
   function fmtDate(iso){ const [Y,M,D] = iso.split('-').map(Number); return new Date(Y,M-1,D).toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric',year:'numeric'}); }
 
-  function evCard(e, withDate){
-    const color = e.kind === 'event' || e.kind === 'cancelled' ? e.cat.color : 'var(--c-away)';
-    const meta = [e.time, e.department, e.contact].filter(Boolean).map(esc).join(' · ');
-    const tags = [e.format && e.format !== 'TBD' ? e.format : '', e.layout && e.layout !== 'TBD' ? e.layout : '', e.status, e.code, e.kind === 'cancelled' ? 'CANCELLED' : '']
-      .filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`).join('');
-    const subs = (e.subitems || []).length ? `<ul>${e.subitems.map(s => `<li>${esc(s.name)}${s.note ? ' — '+esc(s.note) : ''}</li>`).join('')}</ul>` : '';
-    const link = /^https?:\/\//.test(e.listing || '') ? `<div><a href="${esc(e.listing)}" target="_blank" rel="noopener">Event listing ↗</a></div>` : '';
-    return `<div class="ev ${e.kind}" style="border-left-color:${color}">
-      ${withDate ? `<div class="m" style="margin:0 0 2px">${fmtDate(e.date)}</div>` : ''}
-      <div class="t">${esc(e.name)}</div>${meta ? `<div class="m">${meta}</div>` : ''}<div>${tags}</div>${subs}${link}</div>`;
-  }
-
-  function showDay(iso){
-    const list = (byYear[state.year]||[]).filter(e => e.date === iso && visible(e));
-    $('detail').innerHTML = `<h3>${fmtDate(iso)}</h3><p class="hint">${list.length} item${list.length===1?'':'s'}</p>` + list.map(e => evCard(e,false)).join('');
-  }
-  function showSearch(){
-    const list = (byYear[state.year]||[]).filter(e => visible(e) && matches(e));
-    $('detail').innerHTML = `<h3>“${esc(state.q)}” in ${state.year}</h3><p class="hint">${list.length} match${list.length===1?'':'es'} — highlighted in red on the calendar.</p>` + list.map(e => evCard(e,true)).join('');
-  }
-  function resetDetail(){
-    if (state.q) return showSearch();
-    const evs = (byYear[state.year]||[]).filter(e => e.kind === 'event');
-    const busiest = Object.entries(evs.reduce((a,e)=>(a[e.date.slice(0,7)]=(a[e.date.slice(0,7)]||0)+1,a),{})).sort((a,b)=>b[1]-a[1])[0];
-    $('detail').innerHTML = `<h3>${state.year} at a glance</h3><p class="hint">${evs.length} events on the board${busiest ? `; busiest month was <b>${MONTHS[+busiest[0].slice(5)-1]}</b> with ${busiest[1]}` : ''}.<br><br>Click a day for its event list, hover for a preview, or search above. Alt/⌘-click a format chip to show only that format. Cancelled items and staff-away entries are hidden until you switch them on.</p>`;
-  }
 })();
 </script>
 </body>
