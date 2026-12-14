@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T11:55-05:00",
- "count": 1240,
+ "generated": "2026-12-14T15:56-05:00",
+ "count": 1880,
  "events": [
   {
    "date": "2018-11-14",
@@ -3347,6 +3347,2910 @@
    "kind": "event"
   },
   {
+   "date": "2022-01-10",
+   "name": "The Teens are Right: Exploring science and its future with younger generations (podcast)",
+   "time": "5-6pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2022-01-14",
+   "name": "Winter Orientation 2022",
+   "time": "3:00-4:00pm",
+   "format": "TBD",
+   "department": "STUDENT GROUP",
+   "kind": "event"
+  },
+  {
+   "date": "2022-01-24",
+   "name": "The ABCs of Dramaturgical Ecologies",
+   "time": "2:00-4:00pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-01-25",
+   "name": "Production day (MDes students have class in 4S with Beatriz)",
+   "time": "1:30-5:30pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-01-26",
+   "name": "The future of Black employment in higher education institutions: Perspectives from Concordia staff and faculty",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-01-27",
+   "name": "Dramaturgical Ecologies: Podcast Recording",
+   "time": "2-3pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-01-27",
+   "name": "Effective Music Curation with Lexis Charpentier of Music Is My Sanctuary",
+   "time": "11-1pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-01-28",
+   "name": "Narrative and Representational Practices of the Body and Health",
+   "time": "1:00-3:30pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-01-31",
+   "name": "Knowledge Mobilization workshop for public scholars (part 1)",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "D3",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-04",
+   "name": "17 Rooms Exercise 01: No poverty",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "SDGs/17RMs",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-07",
+   "name": "Knowledge Mobilization workshop for public scholars (part 2)",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-09",
+   "name": "The ABCs of Dramaturgical Ecologies (We are back into Hybrid prod y'all)",
+   "time": "1-3pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-10",
+   "name": "Town Hall on Anti-Black Racism Preliminary Recommendations",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-11",
+   "name": "17 Rooms Exercise 02: Zero Hunger",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "SDGs/17RMs",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-11",
+   "name": "Igniting Sustainability Research",
+   "time": "3:00-5:00pm",
+   "format": "TBD",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-14",
+   "name": "Preparing a successful research pitch",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-16",
+   "name": "BPO podcast intro recording with Annick",
+   "time": "12-12:30pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-16",
+   "name": "Conversations on Community Health #2: Environment, Infrastructure, & Public Health",
+   "time": "2:00-4:30pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-17",
+   "name": "Opportunities and Limits of Decolonizing Internationalization",
+   "time": "11:00-12:30pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-18",
+   "name": "17 Rooms Exercise 03: Good health and well-being",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "SDGs/17RMs",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-18",
+   "name": "Picture-Recitation and Medical Storytelling: an artist roundtable with Clare Dolan, MK Czerwiec, and Priyanka Jain",
+   "time": "2-4:30pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-21",
+   "name": "Writing for the public",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-23",
+   "name": "3MT Coaching Sessions (2-4 pm TBC)",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-23",
+   "name": "A conversation with Shimon Amir, one of Concordia's Distinguished University Research Professors",
+   "time": "12-1pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-24",
+   "name": "Black Dance in Focus",
+   "time": "12:00-1:30pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-24",
+   "name": "CiCA: Mara Eagle",
+   "time": "4:30-6:00pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-25",
+   "name": "17 Rooms Exercise 04: Quality education",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "SDGs/17RMs",
+   "kind": "event"
+  },
+  {
+   "date": "2022-02-25",
+   "name": "Keynote Presentation on the Future of Black Storytelling by Canadian Poet, Artist and Concordia alumna, Tawhida Tanya Evanson",
+   "time": "2-3:30 pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-07",
+   "name": "3MT Coaching Sessions - First Session (2-6 pm TBC)",
+   "time": "2-6pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-08",
+   "name": "Women in Electronic Music Navigating The Canadian Music Industry",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-09",
+   "name": "3MT Coaching Sessions - Second Session (2-6 pm TBC)",
+   "time": "2-6pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-10",
+   "name": "Creativ-tea: Conversations about the making and mentoring of art with Amy Atkinson and Nancy Long",
+   "time": "2-3pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-10",
+   "name": "Forces Avenir Info Session",
+   "time": "10:30-11:30am",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-10",
+   "name": "Interdisciplinary Perspectives on Materialities",
+   "time": "12-1pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-10",
+   "name": "Land and Accessible Futures: From Turtle Island to Palestine: How have we been surviving colonization?",
+   "time": "12-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-11",
+   "name": "17 Rooms Exercise 05: Gender equality",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-11",
+   "name": "3MT Dry Run",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-11",
+   "name": "BPO Wellness week panel: Decolonizing Healing Practices",
+   "time": "4:30-6:00pm",
+   "format": "TBD",
+   "department": "PROVOST",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-14",
+   "name": "Writers Read presents The Writing Life",
+   "time": "12-5:30pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-16",
+   "name": "BPO podcast",
+   "time": "12-1pm",
+   "format": "TBD",
+   "department": "PROVOST",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-16",
+   "name": "Research, protocols and Nation-to-Nation relations: A discussion on Indigenous research and the presence of cultural objects within colonial institutions",
+   "time": "11-1pm",
+   "format": "TBD",
+   "department": "OCE",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-17",
+   "name": "Ethical Encounters: 9th Annual Emerging Scholars' Symposium on Oral History, Digital Storytelling, and Creative Practice",
+   "time": "9:30-5:30pm",
+   "format": "TBD",
+   "department": "COHDS",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-18",
+   "name": "17 Rooms Exercise 06: Clean water and sanitation",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-18",
+   "name": "3MT 2022",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-21",
+   "name": "Grieving, Mourning, Memory: A Conversation",
+   "time": "10-11:30am",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-23",
+   "name": "BPO podcast",
+   "time": "12-1pm",
+   "format": "TBD",
+   "department": "PROVOST",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-23",
+   "name": "Celebrating Indigenous Expertise in Sustainability",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-24",
+   "name": "Celebrating Indigenous Expertise in Sustainability",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-25",
+   "name": "Celebrating Indigenous Expertise in Sustainability",
+   "time": "12-5pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-28",
+   "name": "Listening to a Land of Living Memories",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-30",
+   "name": "\"To Feel Good You Must Feel Bad:\" Talking with Sarah Mangle about the COVID-19 Art Project",
+   "time": "4:30-6pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-30",
+   "name": "Miywâcimo! The Indigenous Directions Storytellers Competition.",
+   "time": "2:00-3:30pm",
+   "format": "TBD",
+   "department": "IDLG",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-31",
+   "name": "Creative Writing workshop",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-03-31",
+   "name": "On Administration and Hospitality (CiCA)",
+   "time": "4:30-6:00pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-01",
+   "name": "17 Rooms Exercise 07: Affordable and clean energy",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "SDGs/17RMs",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-01",
+   "name": "One Love, Literary: A Conversation with Dr. Manish Sharma on Chaucer and the Paradox of Love",
+   "time": "2-3pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-04",
+   "name": "Panel Discussion on Student Housing & Youth Homelessness",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-04",
+   "name": "SCOL public lecture",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-04",
+   "name": "Sustainable Innovation and Entrepreneurship (Innovation Lab event)",
+   "time": "12-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-06",
+   "name": "CISSC Community Health Series + Afternoons at the Institute",
+   "time": "12-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-06",
+   "name": "Deindustrialization and the Politics of Our Time (DePOT)",
+   "time": "11:30-12:30",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-06",
+   "name": "The Scarborough Charter: Where do we go from here?",
+   "time": "3:30-5:00pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-07",
+   "name": "Deindustrialization and the Politics of Our Time (DePOT)",
+   "time": "11:30-12:30 pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-07",
+   "name": "Innovation Lab Winter 2022 Challenges",
+   "time": "11:30-1:00pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-07",
+   "name": "RISE and CLOrk real-time performance",
+   "time": "8:30-10:00pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-07",
+   "name": "THE ABC's OF DRAMATURGICAL ECOLOGIES",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-08",
+   "name": "17 Rooms Exercise 08: Decent work and economic growth",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "SDGs/17RMs",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-08",
+   "name": "Sustainable packaging project on view at 4th Space",
+   "time": "2-6pm",
+   "format": "TBD",
+   "department": "SDGs/17RMs",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-11",
+   "name": "ALTER/ego undergraduate conference/gathering",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-12",
+   "name": "\"The Spark\": Courageous Explorations In Materiality and Sustainable Design",
+   "time": "10:00-12:00pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-12",
+   "name": "Easter Egg Hunt",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-13",
+   "name": "INDI Research Day",
+   "time": "3-4pm",
+   "format": "TBD",
+   "department": "INDI",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-13",
+   "name": "The future of women's entrepreneurship and leadership",
+   "time": "12-1:30pm",
+   "format": "TBD",
+   "department": "JMSB",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-14",
+   "name": "Biopolitics & Social Justice",
+   "time": "2:00-4:30pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-14",
+   "name": "Syllabus Deconstruction VI: Understanding and Addressing Biases in STEMM",
+   "time": "11:30-1:30pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-19",
+   "name": "Kari starts working \"full-time\"- ish",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-19",
+   "name": "Listening Beyond, a student podcast about people making change in their communities",
+   "time": "3:30-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-20",
+   "name": "Epicerie interview with Jordan LeBel",
+   "time": "9:00-11:00am",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-20",
+   "name": "Podcast: with DURP Charles Acland",
+   "time": "12-1pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-21",
+   "name": "Concordia – Morocco academic and scientific dialogues",
+   "time": "two sessions",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-22",
+   "name": "17 Rooms Exercise 09: Industry, innovation and infrastructure",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-22",
+   "name": "Public Discussion: Olivia Boudreau and Didier Morelli",
+   "time": "2-3pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-25",
+   "name": "Hoodstop les violences sexuelles: tackling systemic barriers while fostering experiential learning",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "SimoneBeauvoir",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-25",
+   "name": "Megan Joy interview",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-26",
+   "name": "Stephen Gardiner The Ethical Risks of a Climate World Bank",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-27",
+   "name": "Career Trends & Shifts: How Students' Perspectives and Employers' Approaches Are Changing",
+   "time": "10-11:45am",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-28",
+   "name": "A conversation with Catherine Russell, one of Concordia's Distinguished University Research Professors / PODCAST",
+   "time": "10-11am",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-28",
+   "name": "Lived Experience of the Body & Practices of Care",
+   "time": "2:00-4:30pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-04-29",
+   "name": "17 Rooms Exercise 10: Reduced inequalities",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-02",
+   "name": "Design student residency NOTES",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-03",
+   "name": "Design student residency (set-up continues)",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-04",
+   "name": "MDes RESIDENCY Student Crits 9:30-12:30pm",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-05",
+   "name": "MDes RESIDENCY Student Crits 9:30-12:30pm Part 2",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-06",
+   "name": "17 Rooms Exercise 11: Sustainable cities and communities",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-06",
+   "name": "MDes RESIDENCY: Vernissage 5:00-8:00pm",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-09",
+   "name": "MDes EVENT: (Lindsey with Marco Thomas) How Cultivating Living Soil can Improve our Relationship with Urban Ecosystems",
+   "time": "1:30 - 4:30 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-09",
+   "name": "MDes RESIDENCY: (Golriz) Human sensorial exploration in designing a comfortable patient room",
+   "time": "11 am - 12 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-09",
+   "name": "MDes RESIDENCY: (Hosna) Motivation through interaction design",
+   "time": "11 am - 12 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-10",
+   "name": "MDes EVENT: (Larissa) Sustainable Fashion Round Table",
+   "time": "10-11 am",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-10",
+   "name": "MDes EVENT: (Larissa, 3 Parts) Japanese Ways of Designing and Consuming Fashion with Care",
+   "time": "2:30 - 5:30 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-11",
+   "name": "MDes EVENT: (Harley w David Johnston) Making Artist Books with Neural Networks",
+   "time": "1:30 pm - 3 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-11",
+   "name": "MDes EVENT: (William w Carole Lévesque) Walking Practices and Urban Imaginaries",
+   "time": "10 -11 am",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-11",
+   "name": "MDes RESIDENCY: (Alec) Design with Intent to Learn: K-12 student tours & workshops",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-11",
+   "name": "MDes RESIDENCY: (Antoine) Come Play a New Emergent Narratives Game",
+   "time": "3-5 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-11",
+   "name": "MDes RESIDENCY: (Maxime w Daniel Canty) La mise en livre: Le livre comme forme de vie",
+   "time": "11:30-12:30 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-11",
+   "name": "MDes RESIDENCY: (Sanjana) Create your ideal workspace!",
+   "time": "3-4 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-12",
+   "name": "MDes EVENT: (Larissa) Collective Care Through Mending",
+   "time": "2-4 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-12",
+   "name": "MDes EVENT: (Patrick) Material Reuse in the City: A Rapid-Fire Roundtable Discussion",
+   "time": "10 - 11 am",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-12",
+   "name": "MDes RESIDENCY: (Antoine) Come Play a New Emergent Narratives Game (2nd day)",
+   "time": "11:30 am - 2 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-13",
+   "name": "17 Rooms Exercise 12: Responsible consumption and production",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-16",
+   "name": "SPOKENWEB SYMPOSIUM 2022: THE SOUND OF LITERATURE IN TIME: A GRADUATE STUDENT CONFERENCE",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-17",
+   "name": "McKay in France (May 17-June 7)",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-17",
+   "name": "SPOKENWEB SYMPOSIUM 2022: THE SOUND OF LITERATURE IN TIME: A GRADUATE STUDENT CONFERENCE",
+   "time": "10-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-18",
+   "name": "SPOKENWEB SYMPOSIUM 2022: THE SOUND OF LITERATURE IN TIME: A GRADUATE STUDENT CONFERENCE (copy)",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-19",
+   "name": "Conversations on Community Health #5: Review and Wrap-up Session",
+   "time": "2:00-4:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-19",
+   "name": "SPOKENWEB SYMPOSIUM 2022: THE SOUND OF LITERATURE IN TIME: A GRADUATE STUDENT CONFERENCE",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-20",
+   "name": "17 Rooms Exercise 13: Climate action",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-24",
+   "name": "Heather Igoliorte Group 360 Video Testing",
+   "time": "10-2pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-24",
+   "name": "Productivity at what cost: A discussion of labour organizing and the current state of affairs",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-25",
+   "name": "CARE EVENT: Award Ceremony",
+   "time": "3:30 - 4:30 pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-25",
+   "name": "CARE EVENT: Opening",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-25",
+   "name": "CARE EVENT: Panel Discussion",
+   "time": "12 - 1:15 PM",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-25",
+   "name": "CARE: Student Showcases (1 morning & 1 afternoon session)",
+   "time": "10:15-12 pm & 1:30-3",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-26",
+   "name": "CARE EVENT: Alexandre Quintal Co-op Student of the Year Roundtable",
+   "time": "12 - 1:15 pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-26",
+   "name": "CARE: Student Showcases (1 afternoon session)",
+   "time": "1:30 - 5 pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-27",
+   "name": "17 Rooms Exercise 6/14: Clean water and sanitation/Life below water",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-27",
+   "name": "“Public Arts Garage: Concomitant and Collaborative Artistic Practices in the Public Space”",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-30",
+   "name": "We Belong Together: Celebrating Quebec’s English-Speaking Communities",
+   "time": "12-6pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-31",
+   "name": "A conversation with Michel Magnan, one of Concordia's Distinguished University Research Professors",
+   "time": "1-2pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-05-31",
+   "name": "Invisible Stories: Celebration of Asian Heritage Month and Migration Stories",
+   "time": "2:30-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-01",
+   "name": "Public Discussion around the exhibition Children. Portraits d’enfants",
+   "time": "12:30-1:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-03",
+   "name": "17 rooms Exercise 15: Life on land",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-03",
+   "name": "Decolonial Toolbox (Closed Event Launch Workshop)",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-06",
+   "name": "Creativ-tea with Varda Nisar",
+   "time": "11-12pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-06",
+   "name": "NFTs: Learn, Create and Publish",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-07",
+   "name": "Job Market Information Session for PhD Students in Economics",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-07",
+   "name": "Will technology save us? Prospects for effective responses to the climate crisis",
+   "time": "1:30-2:30pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-08",
+   "name": "Thesaurus of No-place and a Film About Emptiness",
+   "time": "10:30-4:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-09",
+   "name": "Thesaurus of No-place and a Film About Emptiness",
+   "time": "10:30-4:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-10",
+   "name": "17 Rooms Exercise 16: Peace, justice and strong institutions",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-13",
+   "name": "Creativ-tea with Dr. Lorrie Blair",
+   "time": "1-2pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-14",
+   "name": "Care-centered Approaches to Oral History-informed Research Creation",
+   "time": "10-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-14",
+   "name": "The 6ix vs Rap Keb: State of the Scenes Panel",
+   "time": "2:00-3:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-15",
+   "name": "Interdisciplinary PhD Student Symposium on Climate Change",
+   "time": "9:30 am - 4pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-16",
+   "name": "Interdisciplinary PhD Student Symposium on Climate Change",
+   "time": "9:30 am - 3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-17",
+   "name": "THE LAST ROOM (17/17) GO TEAM!",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-20",
+   "name": "Annick Residency",
+   "time": "June 20-30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-21",
+   "name": "Annick Residency",
+   "time": "June 20-30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-21",
+   "name": "Decolonial Toolbox (all day stream for National Indigenous Peoples Day)",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-22",
+   "name": "Annick Residency",
+   "time": "June 20-30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-23",
+   "name": "Annick Residency",
+   "time": "June 20-30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-27",
+   "name": "Annick Residency",
+   "time": "June 20-30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-28",
+   "name": "Annick Residency",
+   "time": "June 20-30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-29",
+   "name": "Annick Residency",
+   "time": "June 20-30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-06-30",
+   "name": "Annick Residency",
+   "time": "June 20-30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-05",
+   "name": "Event planning workshop with Racha for Public Scholars",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-07",
+   "name": "Knowledge Sharing 2SLGBTQIAA+ (see notes)",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-08",
+   "name": "“Public Arts Garage: Concomitant and Collaborative Artistic Practices in the Public Space”",
+   "time": "9-3pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-13",
+   "name": "Patrick Leroux Zoom from York Theatre",
+   "time": "10 am - 12 pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-18",
+   "name": "Open with No Events",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-19",
+   "name": "Open with No Events",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-20",
+   "name": "Open with No Events",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-21",
+   "name": "Open with No Events",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-21",
+   "name": "Sustainable Action Fund - Alex Megelas Thing",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-22",
+   "name": "Black Youth Frequency (Interviews Filming)",
+   "time": "9-1pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-25",
+   "name": "Black Youth Frequency (Interviews Filming)",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-26",
+   "name": "Black Youth Frequency (Interviews Filming)",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-27",
+   "name": "Black Youth Frequency (Interviews Filming)",
+   "time": "10-1pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-27",
+   "name": "Fantasia SODEC Table Event",
+   "time": "1-4pm",
+   "format": "TBD",
+   "department": "INDUSTRY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-28",
+   "name": "Alan Shepard Residency (D3)",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "D3",
+   "kind": "event"
+  },
+  {
+   "date": "2022-07-28",
+   "name": "Alan Shepard Residency (D3) SET UP",
+   "time": "12-4 pm",
+   "format": "TBD",
+   "department": "D3",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-04",
+   "name": "Equitable Recruitment in Student Associations",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-08",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-09",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-10",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-11",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-12",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-15",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-16",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-17",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-18",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-19",
+   "name": "Landscape of Hate Residency",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-22",
+   "name": "Tabling: CSCE CU (Concordia Society for Civil Engineering",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-22",
+   "name": "Tabling: CU Co-op Bookstore",
+   "time": "12-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-22",
+   "name": "Tabling: GCES (Gina Cody School Entrepreneurship Society )",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-22",
+   "name": "Tabling: The Link Newspaper",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-22",
+   "name": "Tabling: The Socialist Fightback",
+   "time": "12-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-22",
+   "name": "WIE Podcast",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-23",
+   "name": "CEED (Community. Empowerment Education Development) Concordia",
+   "time": "11-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-23",
+   "name": "CEED (Community. Empowerment Education Development) Concordia",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-23",
+   "name": "JSEC (John Molson Sustainable Enterprise Committee)",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-23",
+   "name": "John Molson Accounting Society (JMAS)",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-23",
+   "name": "Socialist Fightback Association",
+   "time": "12-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-23",
+   "name": "The Link Newspaper",
+   "time": "10-11am",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-24",
+   "name": "Anishnabe Governance: YNC Roundtable",
+   "time": "11-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-25",
+   "name": "Baja SAE (Society of Automotive Engineers)",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-25",
+   "name": "CEED (Community. Empowerment Education Development) Concordia",
+   "time": "10-11am",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-25",
+   "name": "CU Co-op Bookstore",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-25",
+   "name": "Ethical Public Art workshop (Sandra Margolian)",
+   "time": "morning",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-25",
+   "name": "Formula SAE (Society of Automotive Engineers)",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-25",
+   "name": "IAEC CU (International and Ethnic Associations Council)",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-25",
+   "name": "JSEC (John Molson Sustainable Enterprise Committee)",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-26",
+   "name": "BPO at Orientation",
+   "time": "12-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-26",
+   "name": "Center for Gender Advocacy",
+   "time": "3-5:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-26",
+   "name": "GSA (Graduate Students' Association at Concordia University)",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-26",
+   "name": "Kari's last day :(",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-26",
+   "name": "Sustainable CU",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-29",
+   "name": "Baja SAE (Society of Automotive Engineers)",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-29",
+   "name": "Baja SAE (Society of Automotive Engineers)",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-29",
+   "name": "CJAC Concordia",
+   "time": "12-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-29",
+   "name": "Formula SAE (Society of Automotive Engineers)",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-29",
+   "name": "Formula SAE (Society of Automotive Engineers)",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-29",
+   "name": "JSEC (John Molson Sustainable Enterprise Committee)",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-29",
+   "name": "Roller Skating Club",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-30",
+   "name": "BPO at Orientation",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-30",
+   "name": "Baja SAE (Society of Automotive Engineers)",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-30",
+   "name": "CREED CU",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-30",
+   "name": "Center for Gender Advocacy",
+   "time": "3-5:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-30",
+   "name": "FAS Early Career Researchers Tour",
+   "time": "3-3:30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-30",
+   "name": "Formula SAE (Society of Automotive Engineers)",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-31",
+   "name": "Black Initiatives on Campus: Past, Present and Future roundtable (BPO)",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-31",
+   "name": "CEED (Community. Empowerment Education Development) Concordia",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-31",
+   "name": "CJAC Concordia",
+   "time": "1-2pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-08-31",
+   "name": "CU SAE Aerodesign",
+   "time": "10-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-01",
+   "name": "CP3/CUCCR at Orientation",
+   "time": "10-2pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-01",
+   "name": "From Researcher to Leader (V1)",
+   "time": "(set up before) 3-6pm",
+   "format": "TBD",
+   "department": "D3",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-01",
+   "name": "Innovation Lab summer \"loose\" residency",
+   "time": "Mid-may to mid july",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-02",
+   "name": "CJLO Radio",
+   "time": "10-12:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-02",
+   "name": "Community Fair (BPO)",
+   "time": "1-3:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-02",
+   "name": "UAV Drones at Orientation",
+   "time": "3:30-6:00pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-05",
+   "name": "Labour Day (University Closed)",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-06",
+   "name": "BPO at Orientation",
+   "time": "12-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-06",
+   "name": "CP3/CUCCR at Orientation",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "STUDENT GROUP",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-06",
+   "name": "Fall Term Welcome Tour",
+   "time": "1:30-3:00",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-06",
+   "name": "IAEC CU (International and Ethnic Associations Council)",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-06",
+   "name": "SAE Aerodesign",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-06",
+   "name": "Space Concordia CU",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-07",
+   "name": "BPO at Orientation",
+   "time": "12-3",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-07",
+   "name": "CJAC Concordia Television",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-07",
+   "name": "CP3/CUCCR at Orientation",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-07",
+   "name": "CSCE CU (Concordia Society for Civil Engineering",
+   "time": "12-3",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-07",
+   "name": "Fall Term Welcome Tour",
+   "time": "1:30-3:00",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-07",
+   "name": "SCS CU",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-07",
+   "name": "Space CU",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-07",
+   "name": "UAV at Orientation",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-08",
+   "name": "BPO at Orientation",
+   "time": "12-3",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-08",
+   "name": "CFC Farmers Market",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-08",
+   "name": "ENGCOMM",
+   "time": "3-4pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-08",
+   "name": "Fall Term Welcome Tour",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-08",
+   "name": "Hack CU",
+   "time": "3-4pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-08",
+   "name": "SAE Aerodesign",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-08",
+   "name": "Space CU",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-08",
+   "name": "in.site INSTALL",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-09",
+   "name": "BPO at Orientation",
+   "time": "12-3",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-09",
+   "name": "Center for Gender Advocacy",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-09",
+   "name": "Fall Term Welcome Tour",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-09",
+   "name": "GCES Info Session",
+   "time": "5-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-09",
+   "name": "JSBA",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-09",
+   "name": "Socialist Fightback",
+   "time": "3-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-09",
+   "name": "UAV at Orientation",
+   "time": "10-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-09",
+   "name": "in.Site Sustainable Arts Symposium: INSTALL",
+   "time": "12-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-12",
+   "name": "10:30 - 11:15 in.site symposium kickoff with Dean Annie Gerinpresentation livestreamed",
+   "time": "10:30 am",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-12",
+   "name": "11:30 - 2:00 Discover Your Campus: Sustainability Fair",
+   "time": "11:30 am",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-12",
+   "name": "2:00 - 4:00 Co-cogitate: group provocations on sustainability panel discussion livestreamed",
+   "time": "2:00 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-12",
+   "name": "4:00 - 5:00 Kelly Jazvac and Juan Ortiz-Apuy in Conversation discussion livestreamed",
+   "time": "4:00 pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-12",
+   "name": "in.Site: NOTES",
+   "time": "10 am - 2pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-13",
+   "name": "10:00 - 1:00 Mapping what we Try to Forget: Walk and Workshop with Tricia Enns workshop",
+   "time": "10 - 1",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-13",
+   "name": "1:30 - 2:00 The DNA Manifesto - Its Impact and Challenges for Design Education with Martin Racine presentation livestreamed",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-13",
+   "name": "3:00 - 4:00 Mapping Concordia's Sustainability Ecosystem with Karine Balé presentation livestreamed",
+   "time": "3-4",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-14",
+   "name": "10:00 - 11:00 Culture of Colour: an Ecoliteracy of Textile Design with Vanessa Mardirossian presentation livestreamed",
+   "time": "10-11",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-14",
+   "name": "11:30 - 1:30 Ecopoetry Workshop with Christian Favreau and Mariam Saleh workshop",
+   "time": "11:30 - 1:30",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-14",
+   "name": "1:45 - 2:15 Collaboration with Environments: Decolonial Bioplastics Cookbook Launch presentation livestreamed",
+   "time": "1:45 - 2:15",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-14",
+   "name": "2:15 - 2:45 the parachute unfolds : follow the thread with pk langshaw presentation livestreamed",
+   "time": "2:15 - 2:45",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-14",
+   "name": "2:45 - 3:15 Rethinking clothing design, circular economy and collaborative practices with Atelier B presentation livestreamed",
+   "time": "2:45 - 3:15",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-15",
+   "name": "CFC Farmers Market",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-15",
+   "name": "Critical Materialities : Towards Resilient Environments and Technologies with Alice Jarry presentation livestreamed",
+   "time": "1:30 - 3:00",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-15",
+   "name": "Cycles of Attraction with Brice Ammar-Khodja & Philippe Vandal presentation livestreamed",
+   "time": "12:30 - 1:30",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-15",
+   "name": "Introduction to The Sphere with Erik Bordeleau presentation livestreamed",
+   "time": "3:00 - 4:30",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-15",
+   "name": "Solar Dyeing with Locally Foraged Plants: a STAIN Lab Workshop workshop",
+   "time": "10:00 - 12:30",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-16",
+   "name": "Meet the Artist and Exhibition Tour (livetreamed)",
+   "time": "10:30-12:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-16",
+   "name": "OFFSITE: Scales of Waste: An island, an archipelago, and a river with Liz Miller and Isabelle Boucher bike tour (Group meets at Jean-Drapeau metro station)",
+   "time": "12:00-2:00 OFFSITE",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-16",
+   "name": "Workshop: Screen Printing 101 with French Press workshop",
+   "time": "2:00-4:00pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-16",
+   "name": "Workshop: What It Means for This to Breathe",
+   "time": "1:00-2:00pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-16",
+   "name": "in.Site: Day 5 Afternoon (Liz Miller Bike Tour 4SP Shoot)",
+   "time": "2 pm - 6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-17",
+   "name": "MTL Clown Festival (potential residency)",
+   "time": "September 2022",
+   "format": "TBD",
+   "department": "INDI",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-19",
+   "name": "Research in Conversation: VK Preston / Ré Mansbach / Océane Jasor + Nalini Mohabir + Natalie Kouri-Towe",
+   "time": "12-5pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-20",
+   "name": "Research in Conversation: Krista Byers-Heinlein / Thanh Dang-Vu / Carly Ziter + Isabella Richmond",
+   "time": "12-5pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-21",
+   "name": "Research in Conversation: Debbie Folaron / Ann-Louise Davidson / Jean-Philippe Warren",
+   "time": "1-5pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-22",
+   "name": "CFC Farmers Market",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-22",
+   "name": "Elsewhere: Fine Arts Field School",
+   "time": "11:30-2:30pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-22",
+   "name": "GISA",
+   "time": "4-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-23",
+   "name": "Research in Conversation: Sylvain David + Elizabeth Miller + Norman Ravvin / André Gagné / Stephen Yeager",
+   "time": "12-4pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-26",
+   "name": "Black Community Health Check (1 event)",
+   "time": "Sept. 26-Sept. 30",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-27",
+   "name": "Black Community Health Check (no events)",
+   "time": "Sept. 26-Sept. 30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-27",
+   "name": "DPPH Closed Set Filming - Not Event",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-27",
+   "name": "Theology and City 2022 Living Library workshop",
+   "time": "12-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-28",
+   "name": "Black Community Health Check (1 event)",
+   "time": "11-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-28",
+   "name": "Queering Pasolini",
+   "time": "2-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-29",
+   "name": "CFC Farmers Market",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-29",
+   "name": "In.Site Debrief",
+   "time": "11-11:45",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-29",
+   "name": "JMSB BATM Practice Run (Non-Event)",
+   "time": "12-1pm",
+   "format": "TBD",
+   "department": "JMSB",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-30",
+   "name": "Black Community Health Check (2 events)",
+   "time": "11-12 and 1:30-2:30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-09-30",
+   "name": "Finding a Way Together: Interpersonal Ethics in Zhuangzi",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-03",
+   "name": "Innovation Labs",
+   "time": "11-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-03",
+   "name": "Therma: Infrared Residency Day (1 event at 11am)",
+   "time": "10-4pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-04",
+   "name": "(NOTA) Next on the Agenda: Writing Futures in Quebec.",
+   "time": "10-5pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-04",
+   "name": "Election Day streaming?",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-05",
+   "name": "Patrick Lejtenyi Checks In with Carmela Cucuzzella",
+   "time": "11-11:30am",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-05",
+   "name": "The Legacy of Activism at Concordia",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-06",
+   "name": "CFC Farmers Market",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-06",
+   "name": "DURP conversation: Charles Acland and Marc Steinberg",
+   "time": "4-5pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-06",
+   "name": "MDes Introduction (non-event)",
+   "time": "2-3pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-06",
+   "name": "The Nuts and Bolts of Business Analytics",
+   "time": "12-1pm",
+   "format": "TBD",
+   "department": "JMSB",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-07",
+   "name": "Climate Jeopardy",
+   "time": "3-6pm",
+   "format": "TBD",
+   "department": "FAS Sciences",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-10",
+   "name": "University and 4th Space closed (thanksgiving)",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-11",
+   "name": "University Reading day (no classes, but we are open)",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-12",
+   "name": "Shaping Concordia’s Future",
+   "time": "2:30-3:30pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-13",
+   "name": "CFC Farmers Market",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-13",
+   "name": "Evan + Nina / Nova + Nexus",
+   "time": "all day?",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-13",
+   "name": "Patrick Lejtenyi Checks In with Jochen Jaeger",
+   "time": "4:30-5:00pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-13",
+   "name": "Therma: Infrared Residency Day (1 event at 10am)",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-13",
+   "name": "Un an plus tard",
+   "time": "1-3pm",
+   "format": "TBD",
+   "department": "SimoneBeauvoir",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-13",
+   "name": "W100 tours come through",
+   "time": "3:15-4:30pm",
+   "format": "TBD",
+   "department": "INDUSTRY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-14",
+   "name": "Evan + Nina / Nova + Nexus",
+   "time": "all day?",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-14",
+   "name": "How the Labour Market Can Beat the Odds",
+   "time": "11:30-1:00",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-17",
+   "name": "Stats 1:01 (Video Making Workshop)",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "FAS Sciences",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-18",
+   "name": "\"The Mohawk Warrior Society: A Handbook on Sovereignty and Survival\" book launch events",
+   "time": "11:00-4:00pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-18",
+   "name": "Harley Smart + MTL Connect Virtual Workshop",
+   "time": "morning",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-19",
+   "name": "\"The Mohawk Warrior Society: A Handbook on Sovereignty and Survival\" book launch events (copy)",
+   "time": "1-4pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-19",
+   "name": "LEADS 2022 Launch",
+   "time": "10-12:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-20",
+   "name": "CFC Market",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-20",
+   "name": "Evan + Nina / Nova + Nexus",
+   "time": "all day?",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-20",
+   "name": "Therma: Infrared Residency Day (1 event at 10am)",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-21",
+   "name": "Evan + Nina / Nova + Nexus",
+   "time": "all day?",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-22",
+   "name": "Concordia Open House",
+   "time": "10-4pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-22",
+   "name": "Creative Writing - Young Writers Read",
+   "time": "1-2:30pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-22",
+   "name": "Knowledge One VR Installation",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-24",
+   "name": "Gentrification and Students' Housing Rights",
+   "time": "12-1pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-24",
+   "name": "Race, Gentrification and Resistance",
+   "time": "5-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-25",
+   "name": "We are Open for Climate Justice: An Across-Disciplines Fair",
+   "time": "2:00-6:00pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-26",
+   "name": "Evan + Nina / Nova + Nexus",
+   "time": "all day?",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-27",
+   "name": "Book Launch and Fireside Chat with Alex D. Ketchum",
+   "time": "4:30-6:00pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-27",
+   "name": "CFC Market",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-27",
+   "name": "Evan + Nina / Nova + Nexus",
+   "time": "all day?",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-27",
+   "name": "Therma: Residency day",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-28",
+   "name": "President’s Task Force on Anti-Black Racism Launches its Final Report",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-28",
+   "name": "Town Called Malice: Gender, Industrial Closure and Billy Elliot",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-31",
+   "name": "Azfar Promo Video",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-10-31",
+   "name": "Therma: Infrared Residency Day",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-01",
+   "name": "Panel Discussion & Tabling Fair: Demystifying the Arts Funding Landscape",
+   "time": "3:30-6:00pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-01",
+   "name": "The 18th Room",
+   "time": "12:00-1:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-02",
+   "name": "Intimate Models Workshop",
+   "time": "11-12pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-02",
+   "name": "Transforming the Postcards of Memory",
+   "time": "1-2:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-03",
+   "name": "PULSE Residency set-up",
+   "time": "Nov. 2-11th",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-04",
+   "name": "Eight Voices QWF Spoken Word Prize",
+   "time": "1-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-04",
+   "name": "Jazz Stories: En Direct",
+   "time": "3-4:30",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-04",
+   "name": "PULSE residency (set-up)",
+   "time": "Nov. 2-11th",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-07",
+   "name": "PULSE residency: Scenographies of Site-Writing & Critical Spatial Practices Across the Americas",
+   "time": "Nov. 2-11th",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-08",
+   "name": "PULSE residency: Scenographies of Site-Writing & Critical Spatial Practices Across the Americas",
+   "time": "3:00-5:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-09",
+   "name": "PULSE residency: Scenographies of Site-Writing & Critical Spatial Practices Across the Americas",
+   "time": "2:00-5:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-10",
+   "name": "PULSE residency: Scenographies of Site-Writing & Critical Spatial Practices Across the Americas",
+   "time": "3:00-5:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-11",
+   "name": "PULSE residency: Scenographies of Site-Writing & Critical Spatial Practices Across the Americas",
+   "time": "2:00-5:00pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-14",
+   "name": "Applied AI Institute Fall Reception",
+   "time": "3:00-4:00pm",
+   "format": "TBD",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-14",
+   "name": "Character: As Much an External Thing As a Tree or Rock",
+   "time": "12-2pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-15",
+   "name": "Rocking Those Mocs: Dancing for Change",
+   "time": "4:00-5:30pm",
+   "format": "TBD",
+   "department": "IDLG",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-17",
+   "name": "MDes Seminar",
+   "time": "1:30-2:30pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-21",
+   "name": "AI and Science Cluster Meeting",
+   "time": "10-11:30am",
+   "format": "TBD",
+   "department": "INDUSTRY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-21",
+   "name": "Online Age Verification: Social and Technological Aspects",
+   "time": "1:00-2:30pm",
+   "format": "TBD",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-22",
+   "name": "AI and Emerging Technology Cluster Meeting",
+   "time": "12-1:30pm",
+   "format": "TBD",
+   "department": "AI Institute",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-22",
+   "name": "The Iron Ring with Nadia Bhuiyan",
+   "time": "10-11:30am",
+   "format": "TBD",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-23",
+   "name": "Reflecting on the Practices of Mapping Stories",
+   "time": "12-1:30pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-25",
+   "name": "A Conversation about the Platformization of Mental Healthcare",
+   "time": "12:00-1:30pm",
+   "format": "TBD",
+   "department": "JMSB",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-25",
+   "name": "Math & Stats 1:01 – Award Event",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "FAS Sciences",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-28",
+   "name": "AI and Society Cluster Meeting",
+   "time": "10-11:30am",
+   "format": "TBD",
+   "department": "INDUSTRY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-28",
+   "name": "The Iron Ring with Azadeh Datsmalchi",
+   "time": "3-4:30pm",
+   "format": "TBD",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-29",
+   "name": "Patrick Lejtenyi CHECKS IN with Kayleigh Hutt-Taylor",
+   "time": "2-3pm",
+   "format": "TBD",
+   "department": "FAS Sciences",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-30",
+   "name": "Sustainability in the Digital Age - In Conversation with Concordia's First Sustainability Think Tank",
+   "time": "3-4pm",
+   "format": "TBD",
+   "department": "INDUSTRY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-11-30",
+   "name": "The Role of Experiential Learning in a Thriving Economy",
+   "time": "11:30-1:00pm",
+   "format": "TBD",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-01",
+   "name": "scapes : (Critical Materialities) engaging with the micro and macro entanglements of the Anthropocene",
+   "time": "1:30-5:30pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-02",
+   "name": "Objets Trouvés: Material Gatherings for New Narratives (Critical Materialities)",
+   "time": "1:30-5:30pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-05",
+   "name": "Alice Isac's class pops by",
+   "time": "5:45-6:45pm",
+   "format": "TBD",
+   "department": "PROVOST",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-05",
+   "name": "Fall 2022 Innovation Challenges",
+   "time": "11:30-1:00pm",
+   "format": "TBD",
+   "department": "PROVOST",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-06",
+   "name": "Celebrating Women Engineers with NASA Team Chief Julie Bellerose",
+   "time": "3:30 - 5:00 pm",
+   "format": "TBD",
+   "department": "PROVOST",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-08",
+   "name": "PUBLIC SCHOLAR Arwa Hussain: “Representation, Identity, and Experience: The Potentials and Pitfalls of Social Media Presence for Covered Muslim Women",
+   "time": "4:00-5:30pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-12",
+   "name": "Concordia Masterplan Workshop",
+   "time": "date not set",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-13",
+   "name": "Greening Cities: Biodiversity and Livability in Urban Spaces",
+   "time": "1:30-3:00",
+   "format": "TBD",
+   "department": "INDUSTRY",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-14",
+   "name": "potential event with Maimunah Mohd Sharif (Malaysia) is the Executive Director of the United Nations Human Settlements Programme (UN-Habitat)",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2022-12-16",
+   "name": "Chilean film screening/convo COP15",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
    "date": "2023-01-09",
    "name": "CREATIVE RESUSE ARTIST RESIDENCY (CUCCR)",
    "time": "Recurring See Google Calendar",
@@ -6121,9 +9025,1872 @@
    "kind": "event"
   },
   {
+   "date": "2024-01-09",
+   "name": "CUP Unboxing",
+   "time": "11-12pm",
+   "format": "TBD",
+   "department": "LIBRARY",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-10",
+   "name": "Comment créer un nouveau genre de cirque? (Frederique)",
+   "time": "2-3:30",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-10",
+   "name": "Performing Motherhood: Ulfet",
+   "time": "11-12:30",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-11",
+   "name": "Public Scholar Event - Maxine Iannuccilli",
+   "time": "12-3",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-15",
+   "name": "AstroYeast X Canada's North Panel Discussion + Strawberry DNA",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "STUDENT GROUP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-16",
+   "name": "Reducing Dementia Risk (Stefanie Tremblay)",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-17",
+   "name": "« causerie traducteur/auteur » Judith Woodsworth w Sylvain David",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-18",
+   "name": "AI and Sustainability",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "AI Institute",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-19",
+   "name": "Online Safety: Let's Talk",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-19",
+   "name": "The Iron Ring with Riya Dutta",
+   "time": "12-1:30pm",
+   "format": "TBD",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-22",
+   "name": "Worth Defending: Forgotten\" Green Spaces Expo Install",
+   "time": "12-5pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-23",
+   "name": "Worth Defending \"Forgotten\" Green Spaces (STTRI/FUN)",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "FAS Sciences",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-24",
+   "name": "LAB WALK Test Run with Patricia & Christine",
+   "time": "12-4pm",
+   "format": "TBD",
+   "department": "4thSPACE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-25",
+   "name": "IFRC's 2024 research symposium",
+   "time": "1:30-5:30pm",
+   "format": "TBD",
+   "department": "IFRC",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-26",
+   "name": "IFRC's 2024 Research Symposium",
+   "time": "1-5pm",
+   "format": "TBD",
+   "department": "IFRC",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-29",
+   "name": "Feminist Futures in Law",
+   "time": "12-3pm",
+   "format": "TBD",
+   "department": "SimoneBeauvoir",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-29",
+   "name": "The Unfolding of Ardhanārīśvara (South Asia Speaker Series)",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-30",
+   "name": "LAB WALK: Greenhouse",
+   "time": "1-4pm",
+   "format": "TBD",
+   "department": "4thSPACE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-31",
+   "name": "CUP EVENT: The Best in University Press Book Design",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "LIBRARY",
+   "kind": "event"
+  },
+  {
+   "date": "2024-01-31",
+   "name": "Office Research Series: Vincent Larivierere with Tanja Tajmel",
+   "time": "12-2pm",
+   "format": "TBD",
+   "department": "OVPRGS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-02",
+   "name": "Nostalgia Symposium: Time in A Bottle",
+   "time": "10-6pm",
+   "format": "TBD",
+   "department": "MILIEUX",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-05",
+   "name": "Drowned Out w Farhana Sultana (South Asia Speaker Series)",
+   "time": "12-2pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-05",
+   "name": "« causerie traducteur/auteur » Stéphane Martelly +",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-06",
+   "name": "Playing with AI Ethics (Scott DeJong)",
+   "time": "12-3pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-07",
+   "name": "Dévoiler l’équité : lutter contre le racisme structurel PART 2",
+   "time": "2-4pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-07",
+   "name": "Tackling Structural Racism Workshop Series PART 1",
+   "time": "10-12pm",
+   "format": "TBD",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-08",
+   "name": "Digital Identity Management - Azfar Podcast",
+   "time": "4-6pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-08",
+   "name": "Public Scholar Event - Dalia Elsayed",
+   "time": "12-3pm",
+   "format": "TBD",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-09",
+   "name": "3+1 Construction Pitch (Mazdak)",
+   "time": "3-6pm",
+   "format": "TBD",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-12",
+   "name": "Evaluating Excellence: Office of Research: Kelly Cobey",
+   "time": "12-2pm",
+   "format": "TBD",
+   "department": "OVPRGS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-12",
+   "name": "SpokenWeb Event: Sound New Sonic Approaches",
+   "time": "3-5pm",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-13",
+   "name": "Good Medicine Talks",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-13",
+   "name": "WIE Podcast",
+   "time": "1-2:30pm",
+   "format": "TBD",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-14",
+   "name": "Forty-five Passersby Micro-Residency",
+   "time": "2-5pm",
+   "format": "OPEN STUDIO",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-15",
+   "name": "In Love with AI: A Valentine's Day Special",
+   "time": "3-5pm",
+   "format": "PRESENT / WORKSHOP",
+   "department": "AI Institute",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-15",
+   "name": "SARC What is Love? Collaborative Mural Reveal",
+   "time": "12-2pm",
+   "format": "PRESENT / WORKSHOP",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-16",
+   "name": "Playing with AI Ethics (Scott DeJong Game)",
+   "time": "2-5pm",
+   "format": "WORKSHOP",
+   "department": "MILIEUX",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-17",
+   "name": "Winter Open House - Interactive Insights",
+   "time": "11-12pm",
+   "format": "CONVERSATION",
+   "department": "SGS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-17",
+   "name": "Winter Open House - It Takes a Village",
+   "time": "1-3pm",
+   "format": "PANEL",
+   "department": "SGS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-20",
+   "name": "MDES Class",
+   "time": "1:30-4:30pm",
+   "format": "GROUP in 4SP",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-21",
+   "name": "Grow at Home: Oxymel Workshop by Nico",
+   "time": "3-4:30pm",
+   "format": "WORKSHOP",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-21",
+   "name": "Grow at Home: Seedling Workshop by Caleb",
+   "time": "1-2:30pm",
+   "format": "WORKSHOP",
+   "department": "COMMUNITY",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-22",
+   "name": "Behaviour Interactive (Pippin)",
+   "time": "3:30-5:30pm",
+   "format": "PANEL",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-23",
+   "name": "3MT Training - Two Coaching Sessions",
+   "time": "1-5pm",
+   "format": "GROUP in 4SP",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-02-29",
+   "name": "CUP UNBOXING",
+   "time": "10:30-12:00",
+   "format": "UNBOXING",
+   "department": "LIBRARY",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-04",
+   "name": "Behind the Scenes: Open Education Resources",
+   "time": "4-5:30pm",
+   "format": "PANEL",
+   "department": "LIBRARY",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-04",
+   "name": "WIE Podcast: with Myriam Ben Aoun",
+   "time": "2-3pm",
+   "format": "PODCAST",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-05",
+   "name": "3MT Training - One Coaching Session",
+   "time": "10-12pm",
+   "format": "GROUP in 4SP",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-05",
+   "name": "H&A #1 POP UP EXPO (CP3 Plastics)",
+   "time": "2-6pm",
+   "format": "INSTALLATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-06",
+   "name": "Writers Read",
+   "time": "10:30-5pm",
+   "format": "PANEL",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-07",
+   "name": "Public Scholar Event - Vanessa Mardirossian",
+   "time": "12-3pm",
+   "format": "PANEL",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-07",
+   "name": "The Complex in Action (South Asia Speaker Series)",
+   "time": "4-6pm",
+   "format": "PRESENTATION",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-08",
+   "name": "3MT Training - Dry Run",
+   "time": "1-5pm",
+   "format": "PRESENTATION",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-11",
+   "name": "Finding hope in current topics in sustainability science (3min Thesis)",
+   "time": "10:30-12:30pm",
+   "format": "PRESENTATION",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-11",
+   "name": "H&A #2 POP UP EXPO (Sustainability Textile)",
+   "time": "TBD",
+   "format": "POP UP EXPO",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-11",
+   "name": "Reading Group for Hope and Agency (Readings)",
+   "time": "3:30-4:30pm",
+   "format": "READING",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-11",
+   "name": "Traditional Japanese Material Practices (Workshop)",
+   "time": "1:30-2:30pm",
+   "format": "WORKSHOP",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-12",
+   "name": "Agency in Urban Greenspaces: How to get involved in local conservation",
+   "time": "3:45-5pm",
+   "format": "PANEL",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-12",
+   "name": "Applied Solutions to Issues in Sustainability (Panel)",
+   "time": "12-1:30pm",
+   "format": "PANEL",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-12",
+   "name": "H&A #3 POP UP EXPO (Digital Posters)",
+   "time": "TBD",
+   "format": "POP UP EXPO",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-12",
+   "name": "How digital disruptions are changing our social and environmental systems (Panel)",
+   "time": "2:15-3:15pm",
+   "format": "PANEL",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-12",
+   "name": "Marc-Antoni Goulet Keynote (Keynote)",
+   "time": "10-11am",
+   "format": "PRESENTATION",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-13",
+   "name": "Climate of Hope: A Workshop",
+   "time": "9:30-10:30",
+   "format": "WORKSHOP",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-13",
+   "name": "Going to Bat (Workshop)",
+   "time": "2:15-3:15pm",
+   "format": "WORKSHOP",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-13",
+   "name": "Issues in Climate Action",
+   "time": "11-11:45",
+   "format": "PANEL",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-13",
+   "name": "Mitchell McLaren Keynote: Hope and Agency",
+   "time": "4-5pm",
+   "format": "PRESENTATION",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-13",
+   "name": "Transdisciplinarity and Agency: Effecting Change Through Collaboration",
+   "time": "12:30pm - 1:30pm",
+   "format": "PRESENTATION",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-14",
+   "name": "AI2 Research Exchange: Responsable AI Workshop",
+   "time": "3-5pm",
+   "format": "PRESENT / WORKSHOP",
+   "department": "AI Institute",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-15",
+   "name": "3MT The Big Day",
+   "time": "1-5pm",
+   "format": "PRESENTATION",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-15",
+   "name": "Miywacimo! Dry Run",
+   "time": "10-11am",
+   "format": "GROUP in 4SP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-18",
+   "name": "Allyship: From tokensim to activism (CSLP)",
+   "time": "12-6pm",
+   "format": "WORKSHOP",
+   "department": "OVPRGS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-18",
+   "name": "L'allieship : de la symbolique à l'activisme",
+   "time": "12-6pm",
+   "format": "WORKSHOP",
+   "department": "OVPRGS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-19",
+   "name": "MDES Planning Meeting",
+   "time": "2-4pm",
+   "format": "WORKSHOP",
+   "department": "MDes",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-19",
+   "name": "On s'ecoute: Launch",
+   "time": "11-1pm",
+   "format": "PRESENTATION",
+   "department": "OVPRGS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-20",
+   "name": "NGCI 17 Stations PRACTICE EVENT",
+   "time": "12-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-21",
+   "name": "AGRE x15",
+   "time": "3-6pm",
+   "format": "POSTERING",
+   "department": "JMSB",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-22",
+   "name": "EXPO Sciences: Workshops and Livestream",
+   "time": "9-12pm",
+   "format": "SCREENING",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-25",
+   "name": "Expanding Practices",
+   "time": "10-6pm",
+   "format": "PERFORMANCE",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-26",
+   "name": "AI Futures: Can We Imagine Otherwise? Public Scholar Event - Jacob Pitre (Jake)",
+   "time": "4-6pm",
+   "format": "PANEL",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-03-26",
+   "name": "Miywâcimo!",
+   "time": "11-2pm",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-02",
+   "name": "CUCCR Screens, Keyboards and Mice CRT Workshop",
+   "time": "4-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-02",
+   "name": "CUCCR Sustainability Lunch & Learn",
+   "time": "12-1pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-02",
+   "name": "CUCCR: Installation of SAP Pop-Up",
+   "time": "1-3pm",
+   "format": "INSTALLATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-03",
+   "name": "CUCCR WWF Living Planet Leader Workshop",
+   "time": "10-11:30am",
+   "format": "PRESENT / WORKSHOP",
+   "department": "Office Sustainability",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-03",
+   "name": "CUCCR: (SAP) Project Showcase",
+   "time": "12:30-3pm",
+   "format": "PRESENTATION",
+   "department": "Office of Sustainability",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-03",
+   "name": "CUCCR: Climate Geopardy",
+   "time": "3-4pm",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-03",
+   "name": "De-Install of SAP showcase",
+   "time": "4-6pm",
+   "format": "INSTALLATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-04",
+   "name": "(Installation of Drums and Staging for MUSI263)",
+   "time": "4-6",
+   "format": "WORKSHOP",
+   "department": "CUCCR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-04",
+   "name": "CUCCR: Climate Fresk Workshop (Timelapse?)",
+   "time": "2:30-4:00pm",
+   "format": "WORKSHOP",
+   "department": "CUCCR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-04",
+   "name": "CUCCR: Plastic Upcycling w TakaTaka & CP3 (Uganda)",
+   "time": "10-11:30",
+   "format": "PANEL",
+   "department": "CUCCR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-05",
+   "name": "MUSI 263 Songwriting",
+   "time": "10:30-12:30pm",
+   "format": "PERFORMANCE",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-08",
+   "name": "The Alan Shepard Residency Info Session + ECLIPSE! 🌗",
+   "time": "4-6pm",
+   "format": "PRESENT / WORKSHOP",
+   "department": "D3",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-08",
+   "name": "WIE Podcast",
+   "time": "12-3pm",
+   "format": "PODCAST",
+   "department": "GCS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-09",
+   "name": "NGCI Test Run (Cabling)",
+   "time": "10-2pm",
+   "format": "PRODUCTION",
+   "department": "NGCI",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-10",
+   "name": "Ecological Scale",
+   "time": "2-5pm",
+   "format": "PRESENTATION",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-11",
+   "name": "Convergences CASE - LUCC",
+   "time": "10-6pm",
+   "format": "PRESENTATION",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-12",
+   "name": "Public Scholar Paula Bath INSTALL",
+   "time": "10-2pm",
+   "format": "INSTALLATION",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-12",
+   "name": "ReVerb Public Scholar Event - Paula Bath",
+   "time": "2-4pm",
+   "format": "PRESENT / WORKSHOP",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-15",
+   "name": "NGCI Sound 17 Stations INSTALLATION",
+   "time": "12pm-6pm",
+   "format": "INSTALLATION",
+   "department": "NGCI",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-16",
+   "name": "NGCI Sound 17 Stations EVENT",
+   "time": "10-6pm",
+   "format": "POP UP EXPO",
+   "department": "NGCI",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-17",
+   "name": "Digital Sobriety in Information Management",
+   "time": "10-1pm",
+   "format": "PANEL",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-17",
+   "name": "NGCI Sound 17 Stations DEINSTALL (After RMA)",
+   "time": "2pm-6pm",
+   "format": "INSTALLATION",
+   "department": "CONCORDIA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-18",
+   "name": "AI2 Research Exchange: Poster Session",
+   "time": "3-5pm",
+   "format": "POSTERING",
+   "department": "AI Institute",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-19",
+   "name": "Comics as Care - Public Scholar Event - Amy Mazowita",
+   "time": "12-3pm",
+   "format": "WORKSHOP",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-19",
+   "name": "When the Drugs Don't Work -Public Scholar Event - Laura Dominguez",
+   "time": "4-6pm",
+   "format": "PANEL",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-22",
+   "name": "MDes INSTALL DAY",
+   "time": "10-6pm",
+   "format": "INSTALLATION",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-23",
+   "name": "MDes Crits",
+   "time": "10-6pm",
+   "format": "PRESENTATION",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-24",
+   "name": "MDes Crits + Faculty Panel on Design Education",
+   "time": "10-6pm",
+   "format": "PANEL",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-24",
+   "name": "Thoughts on Design Education: Radical Pedagogy",
+   "time": "3:30-5:30pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-25",
+   "name": "International Perspectives on Design",
+   "time": "3-5pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-25",
+   "name": "MDes Student Workshops w Guillaune hosted by Martin",
+   "time": "10-6pm",
+   "format": "WORKSHOP",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-25",
+   "name": "Power Dynamics in Virtual and Built Spaces",
+   "time": "10:30-11:30am",
+   "format": "PRESENT / WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-25",
+   "name": "Visual Diary: Mapping Lived Experience",
+   "time": "12-1pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-26",
+   "name": "Community Building: Co-Design Workshop",
+   "time": "10:30-11:30am",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-26",
+   "name": "MDes Student Workshops w Industry Panel",
+   "time": "10-6pm",
+   "format": "PRESENT / WORKSHOP",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-26",
+   "name": "State of Design: Real World Integrations",
+   "time": "4-6pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-26",
+   "name": "Urban Traces: Graffiti, Decay, and Design as Dialogue",
+   "time": "12-1pm",
+   "format": "PRESENT / WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-29",
+   "name": "Creation and Dissemination of Disinformation in Social and Traditional Media",
+   "time": "11:15-12:45pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-29",
+   "name": "How to Combat the Spread of Mis- and Disinformation?",
+   "time": "10-11am",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-29",
+   "name": "Mis- and Disinformation in Media and Journalism in the Canadian Context",
+   "time": "3:45-5pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-29",
+   "name": "Relation entre la désinformation et le radicalisme et l'extrémisme politiques",
+   "time": "1:15-3:30pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-30",
+   "name": "Bridging Borders and Uniting Practices",
+   "time": "10-11:15am",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-30",
+   "name": "Disinformation and Misinformation",
+   "format": "TBD",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-30",
+   "name": "Final Reflections on Teaching Disinformation in the Classroom",
+   "time": "4:30-6:00pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-30",
+   "name": "How to present difficult subject in the classroom",
+   "time": "2-3:15pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-30",
+   "name": "How to teach the skills needed for students to handle disinformation",
+   "time": "11:30-1:00pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-04-30",
+   "name": "Whole Body / Dance",
+   "time": "3:30-4:15pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-01",
+   "name": "MDES Materials Pick Up",
+   "time": "10am-1pm",
+   "format": "INSTALLATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-02",
+   "name": "Converging Horizons Between Canada and West Africa",
+   "time": "9:15-3pm",
+   "format": "PANEL",
+   "department": "ConU INTL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-03",
+   "name": "B/OLDER Install pt. 1",
+   "time": "10-12pm",
+   "format": "INSTALLATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-03",
+   "name": "B/OLDER Installation pt.2",
+   "time": "4-6pm",
+   "format": "INSTALLATION",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-03",
+   "name": "Citing our Sources?",
+   "time": "2-4pm",
+   "format": "PANEL",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-06",
+   "name": "B/OLDER Screening (Quilting the Memoire) Myriam Rafla",
+   "format": "SCREENING",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-06",
+   "name": "B/OLDER Through the lens of aging: A short film showcase. Screening/Panel Discussion",
+   "time": "2:30pm - 4pm",
+   "format": "SCREENING",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-06",
+   "name": "B/OLDER Zine Workshop",
+   "time": "10:30-1:00pm",
+   "format": "RESIDENCY",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-07",
+   "name": "B/OLDER Joyful Noise Choir",
+   "time": "1:30-2pm",
+   "format": "PERFORMANCE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-07",
+   "name": "B/OLDER Launch",
+   "time": "11-12:30pm",
+   "format": "PRESENTATION",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-07",
+   "name": "B/OLDER Music Therapy Workshop",
+   "time": "2:15-3:30pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-08",
+   "name": "B/OLDER: Escape Room Bag (La Valise de Lise)",
+   "time": "2pm-3pm",
+   "format": "WORKSHOP",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-09",
+   "name": "B/OLD Creative Aging Panel",
+   "time": "11-12:30pm",
+   "format": "PANEL",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-09",
+   "name": "B/OLD Screening (L'été de Bernice)",
+   "time": "11am",
+   "format": "SCREENING",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-09",
+   "name": "B/OLDER Podcast #1 (Forever Young)",
+   "time": "2pm-3pm",
+   "format": "PODCAST",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-09",
+   "name": "B/OLDER Podcast #2 (RECAA)",
+   "time": "3-4pm",
+   "format": "PODCAST",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-10",
+   "name": "B/OLDER Screening (Navigating Turbulence)",
+   "time": "10-10:45am",
+   "format": "SCREENING",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-10",
+   "name": "B/OLDER Town Hall Panel (How to Age in Montreal)",
+   "time": "11am-12:30pm",
+   "format": "CONVERSATION",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-13",
+   "name": "B/OLD Mistreatment in Long-Term Care",
+   "time": "11am-12:30pm",
+   "format": "PANEL",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-13",
+   "name": "B/OLDER BookClub (Who Am AI?)",
+   "time": "2pm-4pm",
+   "format": "CONVERSATION",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-14",
+   "name": "B/OLDER Playing with Age: Disrupting Ageism Workshop",
+   "time": "2pm-3:30pm",
+   "format": "WORKSHOP",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-14",
+   "name": "B/OLDER Propagation Workshop",
+   "time": "11am-12:30pm",
+   "format": "WORKSHOP",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-14",
+   "name": "B/OLDER Student Showcase",
+   "time": "3:30pm-4:30pm",
+   "format": "PRESENTATION",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-15",
+   "name": "B/OLD Panel (Care)",
+   "time": "11am-12:30pm",
+   "format": "PANEL",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-15",
+   "name": "B/OLDER De-Install",
+   "time": "2-6pm",
+   "format": "INSTALLATION",
+   "department": "engAGE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-17",
+   "name": "Multi-layered Authorship - Dario",
+   "time": "2-4pm",
+   "format": "PANEL",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-21",
+   "name": "Empowering Insights (Q-BEKH)",
+   "time": "12-3pm",
+   "format": "PANEL",
+   "department": "OCE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-22",
+   "name": "Good Medicine Talks: Kahnistensera's Stewardship of the Land",
+   "time": "2:30 - 5:30 pm",
+   "format": "CONVERSATION",
+   "department": "COHDS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-23",
+   "name": "CARE 2024",
+   "time": "3:30-5:30pm",
+   "format": "PANEL",
+   "department": "CO-OP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-24",
+   "name": "GEMinAI (Gender Equity in AI)",
+   "time": "4-6pm",
+   "format": "CONVERSATION",
+   "department": "AI Institute",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-28",
+   "name": "A Closer Look - FISH LAB",
+   "time": "10-6pm",
+   "format": "LIVE WALK",
+   "department": "LOYOLA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-05-30",
+   "name": "Davide Quadrio Curatorial Event",
+   "time": "4-5:30pm",
+   "format": "PRESENTATION",
+   "department": "Art History",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-03",
+   "name": "CUP Unboxing",
+   "time": "12:30-2:30pm",
+   "format": "UNBOXING",
+   "department": "CUP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-03",
+   "name": "From Extreme Weather Attribution to Climate Litigation",
+   "time": "3:30-5:30pm",
+   "format": "CONVERSATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-04",
+   "name": "CIREQ - Climate Change",
+   "time": "10am-5pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-05",
+   "name": "CIREQ - Climate Change",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-06",
+   "name": "Alan Shepherd: Workshop Day (Not A True Event)",
+   "format": "GROUP in 4SP",
+   "department": "D3",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-07",
+   "name": "Good Medicine Talks",
+   "time": "11-2pm",
+   "format": "CONVERSATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-10",
+   "name": "Pluri-Lingualism in Education Day 1",
+   "time": "10-6pm",
+   "format": "PRESENT / WORKSHOP",
+   "department": "Etudes Francaises / CSLP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-11",
+   "name": "Pluri-Lingualism in Education Day 2",
+   "time": "10-6pm",
+   "format": "PRESENT/PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-12",
+   "name": "The Banal: Setup Day",
+   "time": "10-6pm",
+   "format": "INSTALLATION",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-13",
+   "name": "The Banal: Performance Day",
+   "time": "10-6pm",
+   "format": "PERFORMANCE",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-14",
+   "name": "The Banal: Take Down Morning",
+   "time": "10-1pm",
+   "format": "INSTALLATION",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-17",
+   "name": "Engaging in/with Communities (Journalism)",
+   "time": "10-6pm",
+   "format": "PRESENT/PANEL",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-18",
+   "name": "Meeting Public Scholars 2024-2025",
+   "time": "2-5pm",
+   "format": "PRODUCTION",
+   "department": "PUBLIC SCHOLAR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-20",
+   "name": "Innovation Labs Summer Sandbox",
+   "time": "1-3pm",
+   "format": "PRESENT / WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-21",
+   "name": "V1 Podcast",
+   "time": "10-1pm",
+   "format": "PODCAST",
+   "department": "V1",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-25",
+   "name": "Design Inquiries - Setup Day",
+   "time": "10-6pm",
+   "format": "OPEN STUDIO",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-26",
+   "name": "Design Inquiries - Clay Workshop",
+   "time": "12-2pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-26",
+   "name": "Design Inquiries - Open Space",
+   "time": "10-6pm",
+   "format": "OPEN STUDIO",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-26",
+   "name": "Solomon Eno ABTEC Event",
+   "time": "3-5pm",
+   "format": "CONVERSATION",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-27",
+   "name": "Design Inquiries - Interview",
+   "format": "INTERVIEW",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-27",
+   "name": "Design Inquiries - Open Space",
+   "time": "10-6pm",
+   "format": "OPEN STUDIO",
+   "kind": "event"
+  },
+  {
+   "date": "2024-06-28",
+   "name": "Design Inquiries - Document + Strike",
+   "time": "10-1pm",
+   "format": "OPEN STUDIO",
+   "kind": "event"
+  },
+  {
+   "date": "2024-07-02",
+   "name": "Student Tour - Welcome Centre",
+   "time": "10:30-12:30pm",
+   "format": "TOUR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-07-10",
+   "name": "A Closer Look: RMA",
+   "time": "11am-1pm",
+   "format": "LIVE WALK",
+   "kind": "event"
+  },
+  {
+   "date": "2024-07-31",
+   "name": "PODCAST SEASON RELEASE!",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-06",
+   "name": "A Closer Look: Urban Gardens",
+   "time": "10-6pm",
+   "format": "LIVE WALK",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-07",
+   "name": "Cecilia GSC Video Shoot",
+   "time": "1-2:30pm",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-07",
+   "name": "Jacks at Portals to the Woods Aug 7 - Aug 15",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-12",
+   "name": "IFRC Talk with Dr. Hemi Whaanga",
+   "time": "3-5pm",
+   "format": "PANEL",
+   "department": "IFRC",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-12",
+   "name": "Mitch's Keynote",
+   "time": "11-12:30pm",
+   "format": "PRESENT/PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-14",
+   "name": "Comm-Un Event on University & Homelessness",
+   "time": "3-6pm",
+   "format": "RESIDENCY",
+   "department": "Social Justice Centre",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-20",
+   "name": "Sustainability Tabling Day",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-21",
+   "name": "engAGE Forever Young",
+   "time": "4-5:30pm",
+   "format": "PODCAST",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-22",
+   "name": "Engineering + SAE Tabling Day",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-23",
+   "name": "Doug at London Aug 16 - Aug 23",
+   "format": "HOLIDAY",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-28",
+   "name": "Winter Podcast 2024 Release!",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-29",
+   "name": "Chaire Jeunesse Autochtones",
+   "time": "1-3pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-08-30",
+   "name": "Josie Fome Documentary Screening",
+   "time": "12:45-1:45pm",
+   "format": "SCREENING",
+   "department": "Alumni (Comms)",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-03",
+   "name": "Space Day!",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-06",
+   "name": "Headlight Launch",
+   "time": "1-3:30pm",
+   "format": "PERFORMANCE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-10",
+   "name": "Bionarratives",
+   "time": "10-12pm",
+   "format": "CONVERSATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-10",
+   "name": "Mitochondrial Drama",
+   "time": "4-6pm",
+   "format": "PERFORMANCE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-10",
+   "name": "SynBio Conversations",
+   "time": "1:30PM-3:30PM",
+   "format": "INTERVIEW",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-10",
+   "name": "Synth Bio Event Day 1 of 3",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-11",
+   "name": "Art Meets Science",
+   "time": "10-12pm",
+   "format": "PRESENT / WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-11",
+   "name": "Democratising SynBio",
+   "time": "4-5:30pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-11",
+   "name": "Microbes to the Rescue",
+   "time": "1:30pm-2:45pm",
+   "format": "PANEL",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-11",
+   "name": "Synth Bio Event Day 2 of 3",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-13",
+   "name": "Canada’s Role in the Future of Food",
+   "time": "1:15pm-2:15pm",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-13",
+   "name": "SynBio Facility Tour & Lab Demos",
+   "time": "11am-12pm",
+   "format": "LIVE WALK",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-13",
+   "name": "Synth Bio Events at Loyola Day 3 of 3",
+   "time": "10-6pm",
+   "format": "LIVE WALK",
+   "department": "4TH SPACE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-16",
+   "name": "Dr. Cathy Richardson - The Forest in Quebec Politics",
+   "time": "2-5pm",
+   "format": "CONVERSATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-17",
+   "name": "maya rae oppenheimer ok press party",
+   "format": "INTERVIEW",
+   "department": "FOFA",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-18",
+   "name": "PhD Humanities Alumni+Student (Homecoming with CISSC)",
+   "time": "4-6pm",
+   "format": "PANEL",
+   "department": "Advancement Office",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-20",
+   "name": "ConU Shuffle Livewalk",
+   "time": "12-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-23",
+   "name": "AIM Lab Walk",
+   "time": "10-1pm",
+   "format": "TBD",
+   "department": "Communications",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-23",
+   "name": "AIM RESIDENCY",
+   "format": "INSTALLATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-24",
+   "name": "AIM RESIDENCY",
+   "time": "10-6pm",
+   "format": "RESIDENCY",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-24",
+   "name": "Photobook Workshop (1 of 3): Intro to Photobooks and Visual Narrative",
+   "time": "2-4pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-24",
+   "name": "Roi & Zied: Documentary Photography with Roï Saade & Zied Ben Romdhane",
+   "time": "11-12:30pm",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-25",
+   "name": "AIM RESIDENCY",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-25",
+   "name": "Photobook Workshop (2 of 3): The Art of Editing and Sequencing",
+   "time": "2-4pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-25",
+   "name": "Rachel Rozanski & Tamara Abdul Had: Site-Specific Ecologies",
+   "time": "11-12:30pm",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-26",
+   "name": "AIM RESIDENCY",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-26",
+   "name": "Diego Bravo and Prakash Krishnan Community Narratives with",
+   "time": "11-12:30pm",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-26",
+   "name": "Photobook Workshop (3 of 3): Zine Making",
+   "time": "2-4pm",
+   "format": "WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-27",
+   "name": "AIM RESIDENCY",
+   "time": "10-6pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-27",
+   "name": "Filús Quilombo Screening",
+   "time": "2-6pm",
+   "format": "SCREENING",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-27",
+   "name": "Personal Narratives with Emery Vanderburgh and Jessie Stainton",
+   "time": "11-12:30pm",
+   "format": "PRESENTATION",
+   "kind": "event"
+  },
+  {
+   "date": "2024-09-30",
+   "name": "AIM RESIDENCY DEINSTALL",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-01",
+   "name": "HUMA PhD Conference - Templates of Care",
+   "format": "POPCORN ASKS",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-02",
+   "name": "Farmers Market in 4thSpace",
+   "time": "3:30-5:45pm",
+   "format": "INSTALLATION",
+   "department": "CFC Concordia Food Coalition",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-02",
+   "name": "Shylah's CFC Food Panel",
+   "time": "12:30-3pm",
+   "format": "PANEL",
+   "department": "CFC Concordia Food Coalition",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-03",
+   "name": "Vol.7 Concordia Art Publishers' Conversation",
+   "time": "2-3:30",
+   "format": "PANEL",
+   "department": "CUP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-03",
+   "name": "Vol.7 Interrogations: Artists' books and social causes",
+   "time": "4-5pm",
+   "format": "PANEL",
+   "department": "FARR",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-03",
+   "name": "Vol.7 Some Magnetic Force: Michael Parke-Taylor x Saelan Twerdy",
+   "time": "1-1:30pm",
+   "format": "PODCAST",
+   "department": "CUP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-03",
+   "name": "Volume 7 - Art Book Fair",
+   "time": "1-4:30pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-07",
+   "name": "Better Images of AI Workshops + Podcasts",
+   "time": "12-2pm",
+   "format": "WORKSHOP",
+   "department": "AI Institute",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-07",
+   "name": "GEMinAI",
+   "time": "4-6pm",
+   "format": "ODDBALL",
+   "department": "AI Institute",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-07",
+   "name": "Potential Protests",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-09",
+   "name": "A Theological Work Ethic",
+   "time": "4:30-6:00pm",
+   "format": "PRESENTATION",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-09",
+   "name": "Exploring Ethics through the Seven Sacred Teachings",
+   "time": "1-2:30pm",
+   "format": "CONVERSATION",
+   "department": "FAS Humanities",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-10",
+   "name": "Family Justice Archives",
+   "time": "4-6pm",
+   "format": "PANEL",
+   "department": "CUP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-11",
+   "name": "Cansbridge Info session",
+   "time": "12-2pm",
+   "format": "PRESENT / WORKSHOP",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-16",
+   "name": "Jackie Martin LABWALK Loyola (Reading Week)",
+   "time": "1-1:30pm",
+   "format": "LIVE WALK",
+   "department": "4TH SPACE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-17",
+   "name": "Sustainability + Research Office (Reading Week)",
+   "time": "2-5pm",
+   "format": "POSTERING",
+   "department": "SUSTAINABILITY",
+   "kind": "event"
+  },
+  {
    "date": "2024-10-21",
    "name": "Gamerella: Bitsy Game Engine Introduction",
    "time": "4-6pm",
+   "format": "WORKSHOP",
+   "department": "MILIEUX",
+   "kind": "event"
+  },
+  {
+   "date": "2024-10-21",
+   "name": "Gamerella: Pixel Art Introduction and Application",
+   "time": "1-3pm",
    "format": "WORKSHOP",
    "department": "MILIEUX",
    "kind": "event"
@@ -6230,6 +10997,12 @@
    "kind": "event"
   },
   {
+   "date": "2024-11-07",
+   "name": "CRIT MATERIALITY VISIT",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
    "date": "2024-11-08",
    "name": "AI Poster Session",
    "time": "4-6pm",
@@ -6330,6 +11103,21 @@
    "kind": "event"
   },
   {
+   "date": "2024-11-27",
+   "name": "Rilla's Student Demo",
+   "time": "11am-12:30pm",
+   "format": "TBD",
+   "department": "MILIEUX",
+   "kind": "event"
+  },
+  {
+   "date": "2024-11-29",
+   "name": "Dawson Student Group Visit",
+   "time": "2-3pm",
+   "format": "TBD",
+   "kind": "event"
+  },
+  {
    "date": "2024-11-29",
    "name": "Innovation Labs Final",
    "time": "12-6pm",
@@ -6353,6 +11141,12 @@
    "kind": "event"
   },
   {
+   "date": "2024-12-04",
+   "name": "Crit Materiality Install",
+   "format": "INSTALLATION",
+   "kind": "event"
+  },
+  {
    "date": "2024-12-05",
    "name": "Crit Materiality",
    "time": "1-5pm",
@@ -6364,6 +11158,12 @@
    "name": "Crit Materiality Day 2",
    "time": "10-2",
    "format": "POP UP EXPO",
+   "kind": "event"
+  },
+  {
+   "date": "2024-12-09",
+   "name": "Crit Materiality De-Install",
+   "format": "INSTALLATION",
    "kind": "event"
   },
   {
@@ -6396,6 +11196,14 @@
    "time": "10-6pm",
    "format": "LIVE WALK",
    "department": "4TH SPACE",
+   "kind": "event"
+  },
+  {
+   "date": "2024-12-17",
+   "name": "Unboxing Filming",
+   "time": "10-12pm",
+   "format": "UNBOXING",
+   "department": "CUP",
    "kind": "event"
   },
   {
